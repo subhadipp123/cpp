@@ -15,7 +15,7 @@ void CombinationSum(vector<int>& v, vector<int>& ans, vector<vector<int>>& Final
 
         ans.push_back(v[i]);
         CombinationSum(v, ans, FinalAns, n, target - v[i], i);
-        ans.pop_back();
+        ans.pop_back(); // backtracking 
     }
 }
 
