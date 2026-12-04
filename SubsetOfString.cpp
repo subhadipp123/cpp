@@ -2,7 +2,7 @@
 #include<string>
 using namespace std;
 void SkipCharacter(string answer, string original){
-    if(original.length()==0){
+    if(original.empty()){
         cout<<answer<<endl;
         return;
     }
